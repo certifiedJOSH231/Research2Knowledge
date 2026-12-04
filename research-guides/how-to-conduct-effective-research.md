@@ -95,6 +95,72 @@ However:
 - Maintain your own critical judgement.
 - Follow relevant academic and professional integrity requirements.
 
+## 9. Evaluate Sources Systematically
+
+Before using a source, examine more than its title or publication platform.
+
+Ask these questions:
+
+- **Authority:** Who wrote or published it? Do they have relevant expertise?
+- **Accuracy:** Are the claims supported by evidence and references?
+- **Relevance:** Does the information directly address your research question?
+- **Currency:** Is the publication date appropriate for your topic?
+- **Purpose:** Is the source intended to inform, persuade, entertain, or sell something?
+- **Limitations:** Does the source acknowledge uncertainty, weaknesses, or possible bias?
+
+Also distinguish between:
+
+- **Primary sources:** Original data, experiments, interviews, official records, or firsthand accounts.
+- **Secondary sources:** Publications that analyse, interpret, or discuss primary sources.
+
+Neither category is automatically better. Choose sources according to your research objectives.
+
+## 10. Search More Strategically
+
+Use focused search terms rather than typing an entire research topic into a search engine.
+
+For example, instead of searching:
+
+"Everything about food packaging and shelf life"
+
+Try:
+
+- Food packaging AND shelf life
+- Modified atmosphere packaging AND food preservation
+- Packaging materials OR food storage
+
+Useful search operators include:
+
+- AND: Finds results containing both terms.
+- OR: Finds results containing either term.
+- NOT: Excludes a term from results.
+
+Where possible, search academic databases, institutional repositories, official publications, and relevant scholarly journals.
+
+## 11. Keep an Evidence Record
+
+For every important source, record:
+
+| Information | What to record |
+|---|---|
+| Author | Individual or organisation |
+| Year | Publication year |
+| Title | Full publication title |
+| Source | Journal, book, institution, or website |
+| Main finding | What the source establishes |
+| Limitations | What it does not establish |
+| Link | DOI or accessible URL |
+
+This makes it easier to verify claims, compare findings, and prepare accurate references.
+
+## Further Reading
+
+1. Purdue Online Writing Lab. [Evaluating Sources of Information](https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/index.html).
+2. Purdue Online Writing Lab. [Research: Where to Begin](https://owl.purdue.edu/owl/research_and_citation/conducting_research/research_overview/index.html).
+3. Purdue Online Writing Lab. [Research and Evidence](https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/research_and_evidence.html).
+4. Caulfield, M. [SIFT: The Four Moves](https://hapgood.us/2019/06/19/sift-the-four-moves/).
+
+These resources provide additional guidance on research planning, source evaluation, evidence, and information verification.
 ## Conclusion
 
 Good research is not simply about gathering information. It is about asking meaningful questions, evaluating evidence, developing sound conclusions, and communicating findings responsibly.

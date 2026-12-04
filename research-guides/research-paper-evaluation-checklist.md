@@ -243,6 +243,14 @@ Critical evaluation is an essential part of responsible research. It helps resea
 
 Research2Knowledge encourages researchers to move beyond collecting academic papers towards understanding, questioning, and evaluating the evidence they contain.
 
+## Download the Excel Evaluation Checklist
+
+Use our downloadable Excel workbook to evaluate academic papers systematically.
+
+The workbook includes 48 evaluation criteria, assessment dropdowns, space for observations, and an automatically calculated summary.
+
+[Download the Research2Knowledge Research Paper Evaluation Checklist (Excel)](../resources/Research2Knowledge_Research_Paper_Evaluation_Checklist.xlsx)
+
 ---
 
 *This checklist is an educational screening resource, not a substitute for a validated appraisal tool or expert methodological assessment.*

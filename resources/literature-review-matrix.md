@@ -50,3 +50,9 @@ For example:
 ### Step 2: Find Relevant Literature
 
 Search appropriate academic databases, institutional repositories,
+
+## Download the Excel Template
+
+Prefer working with a spreadsheet? Download our Excel Literature Review Matrix. It includes a blank template for organising up to 100 research papers, instructions, and illustrative examples.
+
+[Download the Research2Knowledge Literature Review Matrix (Excel)](Research2Knowledge_Literature_Review_Matrix.xlsx)
